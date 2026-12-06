@@ -1,0 +1,4 @@
+[
+  { "name": "Peter Parker", "email": "citizen1@city.test", "role": "Citizen" },
+  { "name": "Mary Jane", "email": "clerk1@city.test", "role": "Clerk" }
+]
